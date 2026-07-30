@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paulina Szarene's 18th Birthday Debut | Swan Princess Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Envelope opening animation overlay -->
+  <div class="envelope-overlay" id="envelope-overlay" aria-hidden="true">
+    <div class="envelope-container">
+      <div class="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="envelope-letter">
+            <div class="letter-content">✨</div>
+          </div>
+        </div>
+      </div>
+      <p class="envelope-text">An invitation for you</p>
+    </div>
+  </div>
+
+  <!-- Decorative background with floating feathers -->
+  <div class="feather-background" aria-hidden="true">
+    <span class="feather feather-1"></span>
+    <span class="feather feather-2"></span>
+    <span class="feather feather-3"></span>
+    <span class="feather feather-4"></span>
+    <span class="feather feather-5"></span>
+  </div>
+
+  <!-- Navigation anchors for smooth section scrolling -->
+  <nav class="page-nav" aria-label="Page navigation">
+    <a href="#details">Details</a>
+    <a href="#story">Story</a>
+  </nav>
+
+  <!-- Optional background waltz music toggle -->
+  <button id="music-toggle" class="music-toggle btn btn-secondary" type="button" aria-pressed="false">Play Waltz</button>
+
+  <main class="page-shell">
+    <!-- Hero section with countdown and swan princess illustration -->
+    <section class="hero-section animate-entry">
+      <div class="hero-copy">
+        <p class="eyebrow">You are cordially invited</p>
+        <h1>Paulina Szarene's <span>18th Birthday Debut</span></h1>
+        <p class="hero-lead">A magical Swan Princess fairytale invitation for a luxury debut evening.</p>
+        <div class="hero-divider"></div>
+        <p class="hero-text">Join us for an unforgettable evening as she celebrates her journey into adulthood.</p>
+        <div class="event-meta">
+          <div>
+            <span>Date</span>
+            <strong>January 14, 2027</strong>
+          </div>
+          <div>
+            <span>Time</span>
+            <strong>6:00 PM</strong>
+          </div>
+          <div>
+            <span>Venue</span>
+            <strong>Taympers, Pakil Laguna</strong>
+          </div>
+          <div>
+            <span>Dress Code</span>
+            <strong>Formal / Pastel Elegance</strong>
+          </div>
+        </div>
+        <div class="countdown-card is-hidden" id="countdown-card">
+          <p>Countdown to the Debut</p>
+          <div class="countdown" id="countdown">
+            <div><span id="days">00</span><small>Days</small></div>
+            <div><span id="hours">00</span><small>Hours</small></div>
+            <div><span id="minutes">00</span><small>Minutes</small></div>
+            <div><span id="seconds">00</span><small>Seconds</small></div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#details" class="btn btn-primary">View Details</a>
+          <button type="button" class="btn btn-secondary" id="open-rsvp-button">RSVP Now</button>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="swan-illustration">
+          <div class="swan-wing wing-left"></div>
+          <div class="swan-body"></div>
+          <div class="swan-wing wing-right"></div>
+          <div class="swan-head"></div>
+          <div class="swan-crown"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event detail section -->
+    <section class="details-section animate-entry" id="details">
+      <div class="section-header">
+        <p class="eyebrow">Event Highlights</p>
+        <h2>What to Expect</h2>
+      </div>
+      <div class="grid cards-grid">
+        <article class="info-card">
+          <h3>Fairytale Entrance</h3>
+          <p>Step into a ballroom adorned in ivory, blush and gold with swan-inspired décor and sparkling candlelight.</p>
+        </article>
+        <article class="info-card">
+          <h3>First Dance</h3>
+          <p>Witness a magical debut waltz and a princess reveal in an evening of romance and timeless choreography.</p>
+        </article>
+        <article class="info-card">
+          <h3>Dining & Dessert</h3>
+          <p>Enjoy an elegant plated dinner, a champagne toast, and a dessert display fit for a royal celebration.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Story section with debutante introduction -->
+    <section class="story-section animate-entry" id="story">
+      <div class="section-header">
+        <p class="eyebrow">Debutante Story</p>
+        <h2>A graceful beginning</h2>
+      </div>
+      <div class="story-copy">
+        <p>Like a graceful swan emerging into her finest form, Paulina Szarene celebrates her 18th birthday surrounded by family and friends.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
